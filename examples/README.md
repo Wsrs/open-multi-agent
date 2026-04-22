@@ -53,6 +53,7 @@ End-to-end examples framed around a concrete problem (meeting summarization, tra
 | Example | Problem solved |
 |---------|----------------|
 | [`cookbook/meeting-summarizer`](cookbook/meeting-summarizer.ts) | Fan-out post-processing of a transcript into summary, structured action items, and sentiment. |
+| [`cookbook/contract-review-dag`](cookbook/contract-review-dag.ts) | Diamond-shaped task DAG (extract → compliance + summary in parallel → final report) with per-task retry and failure isolation. |
 
 ## integrations — external systems
 

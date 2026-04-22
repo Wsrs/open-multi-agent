@@ -1,0 +1,56 @@
+SOFTWARE SERVICES AGREEMENT
+
+Effective Date: April 1, 2026
+Parties: Acme Corp ("Client") and NovaTech Solutions LLC ("Provider")
+
+1. SCOPE OF SERVICES
+Provider shall deliver a cloud-based inventory management platform ("the Platform") including: real-time stock tracking, automated reorder triggers, and a reporting dashboard. Provider shall complete delivery within 90 calendar days of the Effective Date.
+
+2. COMPENSATION
+Client shall pay Provider a total fixed fee of $240,000 USD, payable in three milestones:
+  (a) $80,000 upon execution of this Agreement;
+  (b) $80,000 upon delivery of the beta release;
+  (c) $80,000 upon final acceptance.
+Late payments shall accrue interest at 1.5% per month.
+
+3. INTELLECTUAL PROPERTY
+All code, documentation, and designs produced under this Agreement shall be the sole property of Client upon full payment. Provider retains a non-exclusive license to reuse general-purpose libraries and frameworks developed prior to this Agreement.
+
+4. CONFIDENTIALITY
+Each party agrees not to disclose Confidential Information of the other party to third parties for a period of five (5) years following termination. Confidential Information includes but is not limited to: trade secrets, business plans, customer lists, and technical specifications.
+
+5. DATA PROTECTION
+Provider shall comply with all applicable data protection laws, including GDPR where applicable. Provider shall implement industry-standard encryption (AES-256 at rest, TLS 1.2+ in transit) for all Client data. In the event of a data breach, Provider shall notify Client within 72 hours.
+
+6. WARRANTIES
+Provider warrants that the Platform shall be free from material defects for 12 months following final acceptance. Provider does NOT warrant uninterrupted or error-free operation. Any claims under this warranty must be submitted in writing within 30 days of discovering the defect.
+
+7. LIMITATION OF LIABILITY
+IN NO EVENT SHALL EITHER PARTY'S TOTAL LIABILITY EXCEED THE TOTAL FEES PAID OR PAYABLE UNDER THIS AGREEMENT. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
+
+8. INDEMNIFICATION
+Provider shall indemnify and hold harmless Client against any third-party claims arising from Provider's infringement of intellectual property rights. Client shall indemnify Provider against claims arising from Client's use of the Platform in violation of applicable law.
+
+9. TERMINATION
+Either party may terminate this Agreement with 30 days' written notice if the other party materially breaches and fails to cure within 15 days of receiving notice. Upon termination, Provider shall deliver all work product completed to date and Client shall pay for all work performed through the termination date.
+
+10. FORCE MAJEURE
+Neither party shall be liable for delays caused by events beyond its reasonable control, including but not limited to: natural disasters, war, pandemic, government action, or failure of third-party infrastructure. The affected party must notify the other within 5 business days.
+
+11. DISPUTE RESOLUTION
+Any disputes arising under this Agreement shall first be submitted to mediation. If mediation fails within 30 days, disputes shall be resolved by binding arbitration under the rules of the American Arbitration Association in San Francisco, California. The prevailing party shall be entitled to recover reasonable attorneys' fees.
+
+12. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of California, without regard to conflict of law principles.
+
+13. NON-SOLICITATION
+During the term of this Agreement and for 12 months thereafter, neither party shall directly solicit for employment any employee of the other party who was involved in the performance of this Agreement, without prior written consent.
+
+14. ENTIRE AGREEMENT
+This Agreement constitutes the entire agreement between the parties and supersedes all prior negotiations, representations, and agreements. Amendments must be in writing and signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+_________________________          _________________________
+Acme Corp                          NovaTech Solutions LLC
+By: Jane Smith, CEO                By: Alex Chen, Managing Director
